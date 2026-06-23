@@ -1,0 +1,1615 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bello Manzo | Italian Restaurant in Fredericksburg, VA</title>
+<meta name="description" content="Bello Manzo serves authentic Italian-American cuisine in downtown Fredericksburg, VA. Italian beef sandwiches, handmade pasta, flatbreads, and a full bar with live music. Reserve your table today.">
+<meta property="og:title" content="Bello Manzo | Fredericksburg's Italian-American Kitchen">
+<meta property="og:description" content="Authentic Italian beef, handmade pasta, flatbreads, and a full bar with two outdoor patios in historic downtown Fredericksburg.">
+<meta property="og:image" content="poster.jpg">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://kalnyesgrowth.github.io/bello-manzo-demo/">
+<link href="https://api.fontshare.com/v2/css?f[]=zodiak@400,500,600,700&f[]=general-sans@400,500,600,700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --font-heading: 'Zodiak', serif;
+  --font-body: 'General Sans', sans-serif;
+  --color-bg: #FAF7F2;
+  --color-surface: #F3EDE4;
+  --color-primary: #8B2635;
+  --color-primary-light: rgba(139,38,53,0.08);
+  --color-accent: #C8973E;
+  --color-accent-light: rgba(200,151,62,0.12);
+  --color-dark: #2C1810;
+  --color-body: #5C4A3A;
+  --color-muted: #8A7B6B;
+  --color-border: rgba(44,24,16,0.1);
+  --color-white: #FFFDF9;
+  --text-xs: 0.694rem;
+  --text-sm: 0.833rem;
+  --text-base: 1rem;
+  --text-lg: 1.2rem;
+  --text-xl: 1.44rem;
+  --text-2xl: 1.728rem;
+  --text-3xl: 2.074rem;
+  --text-4xl: 2.488rem;
+  --text-5xl: 2.986rem;
+  --radius: 8px;
+  --radius-lg: 16px;
+  --shadow: 0 2px 20px rgba(44,24,16,0.06);
+  --shadow-lg: 0 8px 40px rgba(44,24,16,0.1);
+  --transition: 0.3s cubic-bezier(0.4,0,0.2,1);
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { overflow-x: hidden; max-width: 100vw; }
+body {
+  font-family: var(--font-body);
+  font-size: var(--text-base);
+  line-height: 1.7;
+  color: var(--color-body);
+  background: var(--color-bg);
+}
+a { text-decoration: none; color: inherit; }
+img { max-width: 100%; display: block; }
+.skip-nav { position: absolute; left: -9999px; top: auto; width: 1px; height: 1px; overflow: hidden; z-index: 9999; }
+.skip-nav:focus { position: fixed; top: 10px; left: 10px; width: auto; height: auto; padding: 12px 24px; background: var(--color-primary); color: #fff; border-radius: var(--radius); font-size: var(--text-base); }
+
+/* NAV */
+nav {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 18px 40px;
+  background: transparent;
+  transition: background var(--transition);
+}
+nav.scrolled { background: rgba(44,24,16,0.95); }
+.nav-logo {
+  font-family: var(--font-heading);
+  font-size: var(--text-xl);
+  font-weight: 700;
+  color: var(--color-white);
+  letter-spacing: 0.02em;
+}
+.nav-links { display: flex; gap: 28px; align-items: center; list-style: none; }
+.nav-links a {
+  font-size: var(--text-sm);
+  font-weight: 500;
+  color: rgba(255,253,249,0.85);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  transition: color var(--transition);
+}
+.nav-links a:hover { color: var(--color-accent); }
+.nav-cta {
+  display: inline-flex; align-items: center; gap: 8px;
+  padding: 10px 24px;
+  border: 1.5px solid rgba(255,253,249,0.5);
+  border-radius: var(--radius);
+  font-family: var(--font-body);
+  font-size: var(--text-sm);
+  font-weight: 600;
+  color: var(--color-white);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  transition: all var(--transition);
+  background: transparent;
+  cursor: pointer;
+}
+.nav-cta:hover { border-color: var(--color-accent); color: var(--color-accent); }
+.nav-phone {
+  font-size: var(--text-sm);
+  font-weight: 600;
+  color: var(--color-white);
+  margin-right: 16px;
+}
+.nav-phone a { color: var(--color-white); }
+.nav-phone a:hover { color: var(--color-accent); }
+.hamburger {
+  display: none; background: none; border: none; cursor: pointer;
+  flex-direction: column; gap: 5px; padding: 8px;
+}
+.hamburger span {
+  width: 24px; height: 2px; background: var(--color-white);
+  transition: all var(--transition);
+}
+
+/* HERO */
+.hero {
+  position: relative;
+  min-height: 100vh;
+  display: flex; align-items: center; justify-content: center;
+  text-align: center;
+  background-image: url('poster.jpg');
+  background-size: cover;
+  background-position: center;
+}
+.hero canvas {
+  position: absolute; top: 0; left: 0; width: 100%; height: 100%;
+  object-fit: cover;
+}
+.hero-overlay {
+  position: absolute; top: 0; left: 0; width: 100%; height: 100%;
+  background: linear-gradient(180deg, rgba(44,24,16,0.6) 0%, rgba(44,24,16,0.8) 100%);
+  z-index: 1;
+}
+.hero-content {
+  position: relative; z-index: 2;
+  max-width: 700px; padding: 0 24px;
+}
+.hero-badge {
+  display: inline-block;
+  padding: 6px 20px;
+  background: rgba(200,151,62,0.15);
+  border-radius: 30px;
+  font-size: var(--text-xs);
+  font-weight: 700;
+  color: var(--color-accent);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  margin-bottom: 20px;
+}
+.hero h1 {
+  font-family: var(--font-heading);
+  font-size: clamp(2.8rem, 6vw, 4.5rem);
+  font-weight: 700;
+  color: var(--color-white);
+  line-height: 1.05;
+  margin-bottom: 16px;
+  letter-spacing: -0.01em;
+}
+.hero-sub {
+  font-size: var(--text-lg);
+  color: rgba(255,253,249,0.8);
+  margin-bottom: 32px;
+  line-height: 1.6;
+}
+.hero-cta {
+  display: inline-flex; align-items: center; gap: 10px;
+  padding: 14px 36px;
+  border: 2px solid rgba(255,253,249,0.5);
+  border-radius: var(--radius);
+  font-family: var(--font-body);
+  font-size: var(--text-base);
+  font-weight: 600;
+  color: var(--color-white);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  transition: all var(--transition);
+  background: transparent;
+}
+.hero-cta:hover { border-color: var(--color-accent); color: var(--color-accent); }
+
+/* TRUST BAR */
+.trust-bar {
+  display: flex; justify-content: center; align-items: center; gap: 0;
+  padding: 20px 24px;
+  background: var(--color-dark);
+}
+.trust-item {
+  display: flex; align-items: center; gap: 10px;
+  padding: 0 32px;
+  white-space: nowrap;
+}
+.trust-item:not(:last-child) { border-right: 1px solid rgba(255,253,249,0.15); }
+.trust-icon {
+  width: 20px; height: 20px; flex-shrink: 0;
+  fill: var(--color-accent);
+}
+.trust-text {
+  font-size: var(--text-sm);
+  font-weight: 600;
+  color: var(--color-white);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+.trust-sub {
+  font-size: var(--text-xs);
+  color: rgba(255,253,249,0.5);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+/* SECTIONS */
+.section { padding: 100px 24px; }
+.section-dark {
+  background-color: var(--color-surface);
+  background-image: url('images/restaurant.jpg');
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+.section-dark::before {
+  content: '';
+  position: absolute; top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(250,247,242,0.92);
+}
+.section-dark > * { position: relative; z-index: 1; }
+.container { max-width: 1200px; margin: 0 auto; }
+.section-label {
+  font-family: var(--font-body);
+  font-size: var(--text-xs);
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--color-primary);
+  margin-bottom: 12px;
+}
+.section-title {
+  font-family: var(--font-heading);
+  font-size: clamp(1.6rem, 4vw, var(--text-4xl));
+  font-weight: 700;
+  color: var(--color-dark);
+  line-height: 1.15;
+  margin-bottom: 16px;
+}
+.section-desc {
+  max-width: 600px;
+  color: var(--color-muted);
+  font-size: var(--text-lg);
+  line-height: 1.7;
+  margin-bottom: 48px;
+}
+.section-desc.center { margin-left: auto; margin-right: auto; text-align: center; }
+
+/* SIGNATURE DISHES */
+.dishes-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+.dish-card {
+  background: var(--color-white);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow);
+  transition: transform var(--transition), box-shadow var(--transition);
+}
+.dish-card:hover { transform: translateY(-6px); box-shadow: var(--shadow-lg); }
+.dish-card-img {
+  width: 100%; height: 220px;
+  object-fit: cover;
+}
+.dish-card-body { padding: 20px; }
+.dish-card-name {
+  font-family: var(--font-heading);
+  font-size: var(--text-xl);
+  font-weight: 600;
+  color: var(--color-dark);
+  margin-bottom: 6px;
+}
+.dish-card-desc {
+  font-size: var(--text-sm);
+  color: var(--color-muted);
+  margin-bottom: 12px;
+  line-height: 1.5;
+}
+.dish-card-price {
+  font-family: var(--font-heading);
+  font-size: var(--text-lg);
+  font-weight: 700;
+  color: var(--color-primary);
+}
+
+/* MENU */
+.menu-tabs {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 40px;
+  justify-content: center;
+}
+.menu-tab {
+  padding: 10px 22px;
+  border: 1.5px solid var(--color-border);
+  border-radius: 30px;
+  font-family: var(--font-body);
+  font-size: var(--text-sm);
+  font-weight: 600;
+  color: var(--color-muted);
+  background: transparent;
+  cursor: pointer;
+  transition: all var(--transition);
+  letter-spacing: 0.02em;
+}
+.menu-tab:hover { border-color: var(--color-primary); color: var(--color-primary); }
+.menu-tab.active {
+  background: var(--color-primary);
+  border-color: var(--color-primary);
+  color: var(--color-white);
+}
+.menu-panel { display: none; }
+.menu-panel.active { display: block; }
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px 40px;
+}
+.menu-item {
+  display: flex; justify-content: space-between; align-items: baseline;
+  padding: 14px 0;
+  border-bottom: 1px dashed var(--color-border);
+}
+.menu-item-name {
+  font-family: var(--font-heading);
+  font-size: var(--text-lg);
+  font-weight: 600;
+  color: var(--color-dark);
+}
+.menu-item-desc {
+  font-size: var(--text-sm);
+  color: var(--color-muted);
+  margin-top: 2px;
+}
+.menu-item-price {
+  font-family: var(--font-heading);
+  font-size: var(--text-lg);
+  font-weight: 700;
+  color: var(--color-primary);
+  white-space: nowrap;
+  margin-left: 16px;
+}
+
+/* ABOUT */
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: center;
+}
+.about-img {
+  width: 100%;
+  height: 480px;
+  object-fit: cover;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-lg);
+}
+.about-text p {
+  margin-bottom: 20px;
+  line-height: 1.8;
+}
+.about-quote {
+  font-family: var(--font-heading);
+  font-size: var(--text-xl);
+  font-style: italic;
+  color: var(--color-primary);
+  border-left: 3px solid var(--color-accent);
+  padding-left: 20px;
+  margin: 28px 0;
+  line-height: 1.5;
+}
+
+/* PROCESS / TIMELINE */
+.timeline { position: relative; max-width: 700px; margin: 0 auto; }
+.timeline::before {
+  content: '';
+  position: absolute;
+  left: 24px; top: 0; bottom: 0;
+  width: 2px;
+  background: var(--color-border);
+}
+.timeline-line {
+  position: absolute;
+  left: 24px; top: 0;
+  width: 2px; height: 0;
+  background: var(--color-primary);
+  transition: height 0.1s linear;
+}
+.timeline-step {
+  position: relative;
+  padding-left: 72px;
+  padding-bottom: 48px;
+}
+.timeline-dot {
+  position: absolute;
+  left: 14px; top: 4px;
+  width: 22px; height: 22px;
+  border-radius: 50%;
+  background: var(--color-bg);
+  border: 2px solid var(--color-border);
+  transition: all var(--transition);
+  z-index: 1;
+}
+.timeline-step.active .timeline-dot {
+  background: var(--color-primary);
+  border-color: var(--color-primary);
+}
+.timeline-num {
+  font-family: var(--font-heading);
+  font-size: var(--text-xs);
+  font-weight: 700;
+  color: var(--color-muted);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  margin-bottom: 6px;
+}
+.timeline-title {
+  font-family: var(--font-heading);
+  font-size: var(--text-2xl);
+  font-weight: 700;
+  color: var(--color-dark);
+  margin-bottom: 8px;
+}
+.timeline-desc {
+  color: var(--color-muted);
+  line-height: 1.7;
+}
+
+/* REVIEWS */
+.reviews-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+  margin-bottom: 40px;
+}
+.review-card {
+  background: var(--color-white);
+  border-radius: var(--radius-lg);
+  padding: 32px;
+  box-shadow: var(--shadow);
+}
+.review-stars {
+  display: flex; gap: 3px; margin-bottom: 16px;
+}
+.review-star { width: 18px; height: 18px; fill: var(--color-accent); }
+.review-text {
+  font-size: var(--text-base);
+  color: var(--color-body);
+  line-height: 1.7;
+  margin-bottom: 20px;
+  font-style: italic;
+}
+.review-author {
+  display: flex; align-items: center; gap: 12px;
+}
+.review-avatar {
+  width: 44px; height: 44px;
+  border-radius: 50%;
+  background: var(--color-primary-light);
+  display: flex; align-items: center; justify-content: center;
+  font-family: var(--font-heading);
+  font-weight: 700;
+  color: var(--color-primary);
+  font-size: var(--text-lg);
+}
+.review-name {
+  font-weight: 600;
+  color: var(--color-dark);
+}
+.review-date {
+  font-size: var(--text-sm);
+  color: var(--color-muted);
+}
+.reviews-cta {
+  text-align: center;
+  padding: 24px;
+  background: var(--color-white);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow);
+}
+.reviews-cta p { margin-bottom: 12px; color: var(--color-dark); font-weight: 500; }
+.reviews-cta a {
+  display: inline-flex; align-items: center; gap: 8px;
+  padding: 12px 28px;
+  background: var(--color-primary);
+  color: var(--color-white);
+  border-radius: var(--radius);
+  font-weight: 600;
+  font-size: var(--text-sm);
+  letter-spacing: 0.04em;
+  transition: background var(--transition);
+}
+.reviews-cta a:hover { background: #6E1E2A; }
+
+/* HOURS & LOCATION */
+.hours-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+  align-items: start;
+}
+.hours-list { list-style: none; }
+.hours-list li {
+  display: flex; justify-content: space-between;
+  padding: 14px 0;
+  border-bottom: 1px solid var(--color-border);
+  font-size: var(--text-base);
+}
+.hours-list .day { font-weight: 600; color: var(--color-dark); }
+.hours-list .time { color: var(--color-body); }
+.hours-list li.today { background: var(--color-primary-light); padding: 14px 12px; border-radius: var(--radius); }
+.hours-list li.today .day { color: var(--color-primary); }
+.hours-list li.closed .time { color: var(--color-primary); font-weight: 600; }
+.map-container {
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow);
+}
+.map-container iframe { width: 100%; height: 320px; border: none; }
+.location-info { margin-top: 20px; }
+.location-info p { margin-bottom: 8px; }
+.location-info a { color: var(--color-primary); font-weight: 600; }
+.location-info a:hover { color: var(--color-accent); }
+
+/* FAQ */
+.faq-list { max-width: 800px; margin: 0 auto; }
+.faq-item {
+  border-bottom: 1px solid var(--color-border);
+}
+.faq-item summary {
+  padding: 20px 0;
+  cursor: pointer;
+  font-family: var(--font-heading);
+  font-size: var(--text-lg);
+  font-weight: 600;
+  color: var(--color-dark);
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.faq-item summary::after {
+  content: '+';
+  font-size: var(--text-2xl);
+  color: var(--color-primary);
+  font-weight: 300;
+  transition: transform var(--transition);
+}
+.faq-item[open] summary::after {
+  content: '\2212';
+}
+.faq-answer {
+  padding: 0 0 20px;
+  color: var(--color-body);
+  line-height: 1.7;
+}
+
+/* CTA BANNER */
+.cta-banner {
+  padding: 80px 24px;
+  background: var(--color-dark);
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+.cta-banner::before {
+  content: '';
+  position: absolute; top: 0; left: 0; right: 0; bottom: 0;
+  background: radial-gradient(ellipse at center, rgba(200,151,62,0.08) 0%, transparent 70%);
+}
+.cta-banner > * { position: relative; z-index: 1; }
+.cta-banner h2 {
+  font-family: var(--font-heading);
+  font-size: clamp(1.8rem, 4vw, var(--text-4xl));
+  color: var(--color-white);
+  margin-bottom: 12px;
+}
+.cta-banner p {
+  color: rgba(255,253,249,0.7);
+  font-size: var(--text-lg);
+  margin-bottom: 32px;
+}
+.cta-buttons {
+  display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;
+}
+.btn-primary {
+  display: inline-flex; align-items: center; gap: 8px;
+  padding: 14px 32px;
+  background: var(--color-primary);
+  color: var(--color-white);
+  border-radius: var(--radius);
+  font-weight: 600;
+  font-size: var(--text-base);
+  letter-spacing: 0.04em;
+  transition: background var(--transition);
+  border: none; cursor: pointer;
+}
+.btn-primary:hover { background: #6E1E2A; }
+.btn-outline {
+  display: inline-flex; align-items: center; gap: 8px;
+  padding: 14px 32px;
+  border: 2px solid rgba(255,253,249,0.4);
+  color: var(--color-white);
+  border-radius: var(--radius);
+  font-weight: 600;
+  font-size: var(--text-base);
+  letter-spacing: 0.04em;
+  transition: all var(--transition);
+  background: transparent; cursor: pointer;
+}
+.btn-outline:hover { border-color: var(--color-accent); color: var(--color-accent); }
+
+/* FOOTER */
+footer {
+  background: #1A0E08;
+  padding: 60px 24px 24px;
+  color: rgba(255,253,249,0.6);
+}
+.footer-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr;
+  gap: 40px;
+  max-width: 1200px;
+  margin: 0 auto 40px;
+}
+.footer-brand {
+  font-family: var(--font-heading);
+  font-size: var(--text-2xl);
+  font-weight: 700;
+  color: var(--color-white);
+  margin-bottom: 16px;
+}
+.footer-tagline {
+  font-style: italic;
+  color: var(--color-accent);
+  margin-bottom: 16px;
+}
+footer h4 {
+  font-family: var(--font-heading);
+  font-size: var(--text-base);
+  font-weight: 600;
+  color: var(--color-white);
+  margin-bottom: 16px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+.footer-links { list-style: none; }
+.footer-links li { margin-bottom: 10px; }
+.footer-links a {
+  font-size: var(--text-sm);
+  color: rgba(255,253,249,0.6);
+  transition: color var(--transition);
+}
+.footer-links a:hover { color: var(--color-accent); }
+.footer-bottom {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding-top: 24px;
+  border-top: 1px solid rgba(255,253,249,0.1);
+  text-align: center;
+  font-size: var(--text-xs);
+}
+
+/* MOBILE STICKY */
+.mobile-sticky {
+  display: none;
+  position: fixed;
+  bottom: 0; left: 0; right: 0;
+  z-index: 90;
+  padding: 12px 16px;
+  gap: 10px;
+  background: var(--color-dark);
+  box-shadow: 0 -4px 20px rgba(0,0,0,0.2);
+}
+.mobile-sticky a {
+  flex: 1;
+  display: flex; align-items: center; justify-content: center; gap: 8px;
+  padding: 14px;
+  border-radius: var(--radius);
+  font-weight: 600;
+  font-size: var(--text-sm);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+.mobile-sticky .sticky-call {
+  background: var(--color-primary);
+  color: var(--color-white);
+}
+.mobile-sticky .sticky-reserve {
+  background: transparent;
+  border: 1.5px solid var(--color-accent);
+  color: var(--color-accent);
+}
+.mobile-sticky svg { width: 18px; height: 18px; fill: currentColor; }
+
+/* POPUPS */
+.popup-overlay {
+  display: none;
+  position: fixed; top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(44,24,16,0.6);
+  z-index: 200;
+  align-items: center; justify-content: center;
+  padding: 24px;
+}
+.popup-overlay.active { display: flex; }
+.popup {
+  background: var(--color-white);
+  border-radius: var(--radius-lg);
+  padding: 40px;
+  max-width: 480px;
+  width: 100%;
+  position: relative;
+  box-shadow: var(--shadow-lg);
+}
+.popup-close {
+  position: absolute; top: 16px; right: 16px;
+  background: none; border: none; cursor: pointer;
+  font-size: 24px; color: var(--color-muted);
+  line-height: 1;
+}
+.popup h3 {
+  font-family: var(--font-heading);
+  font-size: var(--text-2xl);
+  color: var(--color-dark);
+  margin-bottom: 12px;
+}
+.popup p { margin-bottom: 20px; color: var(--color-body); }
+.popup input {
+  width: 100%;
+  padding: 14px 16px;
+  border: 1.5px solid var(--color-border);
+  border-radius: var(--radius);
+  font-family: var(--font-body);
+  font-size: var(--text-base);
+  margin-bottom: 12px;
+  outline: none;
+  transition: border-color var(--transition);
+}
+.popup input:focus { border-color: var(--color-primary); }
+.popup .btn-primary { width: 100%; justify-content: center; }
+
+/* LANGUAGE TOGGLE */
+.lang-toggle {
+  position: fixed;
+  bottom: 80px; right: 20px;
+  z-index: 95;
+  display: flex; align-items: center; gap: 6px;
+  padding: 10px 18px;
+  background: var(--color-white);
+  border: 1.5px solid var(--color-border);
+  border-radius: 30px;
+  box-shadow: var(--shadow-lg);
+  cursor: pointer;
+  font-family: var(--font-body);
+  font-size: var(--text-sm);
+  font-weight: 600;
+  color: var(--color-dark);
+  transition: all var(--transition);
+}
+.lang-toggle:hover { border-color: var(--color-primary); }
+.lang-toggle .flag { font-size: 18px; }
+
+/* MOBILE */
+@media (max-width: 768px) {
+  nav { padding: 14px 20px; }
+  .nav-links { display: none; }
+  .nav-phone { display: none; }
+  .hamburger { display: flex; }
+  .nav-links.open {
+    display: flex;
+    flex-direction: column;
+    position: fixed;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: rgba(44,24,16,0.98);
+    padding: 80px 40px;
+    gap: 24px;
+    z-index: 99;
+  }
+  .nav-links.open a { font-size: var(--text-lg); color: var(--color-white); }
+  .hero h1 { font-size: var(--text-3xl); }
+  .hero-sub { font-size: var(--text-base); }
+  .section { padding: 60px 20px; }
+  .dishes-grid { grid-template-columns: repeat(2, 1fr); gap: 16px; }
+  .dish-card-img { height: 160px; }
+  .menu-grid { grid-template-columns: 1fr; }
+  .about-grid { grid-template-columns: 1fr; gap: 32px; }
+  .about-img { height: 300px; }
+  .reviews-grid { grid-template-columns: 1fr; }
+  .hours-grid { grid-template-columns: 1fr; gap: 32px; }
+  .footer-grid { grid-template-columns: 1fr 1fr; gap: 24px; }
+  .trust-bar { flex-wrap: wrap; gap: 12px; padding: 16px; }
+  .trust-item { padding: 0 16px; }
+  .trust-item:not(:last-child) { border-right: none; }
+  .mobile-sticky { display: flex; }
+  body { padding-bottom: 72px; }
+  .lang-toggle { bottom: 90px; right: 12px; }
+  .menu-tabs { gap: 6px; }
+  .menu-tab { padding: 8px 16px; font-size: var(--text-xs); }
+  .popup { padding: 28px; margin: 16px; }
+}
+@media (max-width: 480px) {
+  .dishes-grid { grid-template-columns: 1fr; }
+  .trust-bar { flex-direction: column; align-items: center; }
+  .trust-item { border-right: none !important; }
+  .footer-grid { grid-template-columns: 1fr; }
+  .cta-buttons { flex-direction: column; align-items: center; }
+}
+</style>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Restaurant",
+  "name": "Bello Manzo",
+  "image": "poster.jpg",
+  "url": "https://kalnyesgrowth.github.io/bello-manzo-demo/",
+  "telephone": "(540) 681-1566",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "715 Caroline St",
+    "addressLocality": "Fredericksburg",
+    "addressRegion": "VA",
+    "postalCode": "22401",
+    "addressCountry": "US"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 38.3013727,
+    "longitude": -77.4592271
+  },
+  "servesCuisine": ["Italian", "American"],
+  "priceRange": "$$",
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.7",
+    "reviewCount": "149"
+  },
+  "openingHoursSpecification": [
+    {"@type": "OpeningHoursSpecification", "dayOfWeek": "Monday", "opens": "11:00", "closes": "19:00"},
+    {"@type": "OpeningHoursSpecification", "dayOfWeek": "Wednesday", "opens": "11:00", "closes": "20:00"},
+    {"@type": "OpeningHoursSpecification", "dayOfWeek": "Thursday", "opens": "11:00", "closes": "20:00"},
+    {"@type": "OpeningHoursSpecification", "dayOfWeek": "Friday", "opens": "11:00", "closes": "21:00"},
+    {"@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "11:00", "closes": "21:00"},
+    {"@type": "OpeningHoursSpecification", "dayOfWeek": "Sunday", "opens": "11:00", "closes": "17:00"}
+  ],
+  "hasMenu": "https://online.skytab.com/c578852c91c889b67dc393fb2d81378a",
+  "acceptsReservations": "True"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type": "Question", "name": "What kind of food does Bello Manzo serve?", "acceptedAnswer": {"@type": "Answer", "text": "Bello Manzo specializes in Italian-American cuisine with a focus on premium beef. Our menu features Chicago-style Italian beef sandwiches, handmade pasta, wood-fired flatbreads, shareables, entrees, and desserts. We also have a full bar."}},
+    {"@type": "Question", "name": "Does Bello Manzo take reservations?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, we accept reservations through our online booking system. You can also walk in, but reservations are recommended for weekend evenings and parties of 4 or more."}},
+    {"@type": "Question", "name": "Does Bello Manzo offer outdoor dining?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, we have two outdoor patios available for dining, weather permitting. One features a stage area for live music events."}},
+    {"@type": "Question", "name": "What are Bello Manzo's hours?", "acceptedAnswer": {"@type": "Answer", "text": "Monday 11am-7pm, Tuesday CLOSED, Wednesday-Thursday 11am-8pm, Friday-Saturday 11am-9pm, Sunday 11am-5pm. Happy Hour runs 3-6pm Monday through Friday."}},
+    {"@type": "Question", "name": "Does Bello Manzo offer online ordering or delivery?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, you can order online for pickup through our SkyTab ordering system. We recommend dining in for the full experience."}},
+    {"@type": "Question", "name": "Is there a Happy Hour at Bello Manzo?", "acceptedAnswer": {"@type": "Answer", "text": "Yes! Happy Hour runs Monday through Friday from 3pm to 6pm with specials on drinks and select menu items."}},
+    {"@type": "Question", "name": "Can Bello Manzo accommodate large groups?", "acceptedAnswer": {"@type": "Answer", "text": "Absolutely. We regularly accommodate parties and large groups. One reviewer dined with 12 friends and praised the service and food. Please call ahead or reserve online for groups of 6 or more."}},
+    {"@type": "Question", "name": "Where is Bello Manzo located?", "acceptedAnswer": {"@type": "Answer", "text": "Bello Manzo is located at 715 Caroline Street in historic downtown Fredericksburg, Virginia 22401. We are walking distance from many shops and attractions on Caroline Street."}}
+  ]
+}
+</script>
+</head>
+<body>
+<a href="#main" class="skip-nav">Skip to main content</a>
+
+<!-- NAV -->
+<nav>
+  <a href="#" class="nav-logo">Bello Manzo</a>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#dishes">Menu</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#reviews">Reviews</a></li>
+    <li><a href="#hours">Hours</a></li>
+    <li><a href="#faq">FAQ</a></li>
+  </ul>
+  <div style="display:flex;align-items:center;gap:12px;">
+    <span class="nav-phone"><a href="tel:+15406811566">(540) 681-1566</a></span>
+    <a href="https://reservations.shift4payments.com/#/d6046e52-9bbc-4888-93e2-9be7bfc10700" target="_blank" class="nav-cta">Reserve a Table</a>
+  </div>
+  <button class="hamburger" aria-label="Toggle menu" aria-expanded="false" onclick="toggleMenu()">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="main">
+  <canvas id="heroCanvas"></canvas>
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <span class="hero-badge" data-en="Downtown Fredericksburg" data-es="Centro de Fredericksburg">Downtown Fredericksburg</span>
+    <h1>Bello Manzo</h1>
+    <p class="hero-sub" data-en="A tribute to the excellence of American beef. Where families come together to savor exquisite food and create enduring memories." data-es="Un tributo a la excelencia de la carne americana. Donde las familias se reunen para saborear comida exquisita y crear recuerdos duraderos.">A tribute to the excellence of American beef. Where families come together to savor exquisite food and create enduring memories.</p>
+    <a href="https://reservations.shift4payments.com/#/d6046e52-9bbc-4888-93e2-9be7bfc10700" target="_blank" class="hero-cta" data-en="Reserve a Table" data-es="Reservar Mesa">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+      Reserve a Table
+    </a>
+  </div>
+</section>
+
+<!-- TRUST BAR -->
+<div class="trust-bar">
+  <div class="trust-item">
+    <svg class="trust-icon" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+    <div>
+      <div class="trust-text">4.7 Google</div>
+      <div class="trust-sub" data-en="149 Reviews" data-es="149 Resenas">149 Reviews</div>
+    </div>
+  </div>
+  <div class="trust-item">
+    <svg class="trust-icon" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67V7z"/></svg>
+    <div>
+      <div class="trust-text" data-en="Happy Hour" data-es="Hora Feliz">Happy Hour</div>
+      <div class="trust-sub">3-6PM Mon-Fri</div>
+    </div>
+  </div>
+  <div class="trust-item">
+    <svg class="trust-icon" viewBox="0 0 24 24"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm0 16H5V5h14v14zM7 10h2v7H7zm4-3h2v10h-2zm4 6h2v4h-2z"/></svg>
+    <div>
+      <div class="trust-text" data-en="Since 2023" data-es="Desde 2023">Since 2023</div>
+      <div class="trust-sub" data-en="Family Owned" data-es="Familiar">Family Owned</div>
+    </div>
+  </div>
+  <div class="trust-item">
+    <svg class="trust-icon" viewBox="0 0 24 24"><path d="M12 3L2 12h3v8h6v-6h2v6h6v-8h3L12 3zm0 2.84L18 11v8h-2v-6H8v6H6v-8l6-5.16z"/></svg>
+    <div>
+      <div class="trust-text" data-en="Two Patios" data-es="Dos Terrazas">Two Patios</div>
+      <div class="trust-sub" data-en="Outdoor Dining" data-es="Al Aire Libre">Outdoor Dining</div>
+    </div>
+  </div>
+</div>
+
+<!-- SIGNATURE DISHES -->
+<section class="section" id="dishes">
+  <div class="container">
+    <div style="text-align:center;">
+      <p class="section-label" data-en="Our Specialties" data-es="Nuestras Especialidades">Our Specialties</p>
+      <h2 class="section-title" data-en="Signature Dishes" data-es="Platos Exclusivos">Signature Dishes</h2>
+      <p class="section-desc center" data-en="Crafted with 25+ years of culinary experience by our Executive Chef from Chicago." data-es="Elaborados con mas de 25 anos de experiencia culinaria por nuestro Chef Ejecutivo de Chicago.">Crafted with 25+ years of culinary experience by our Executive Chef from Chicago.</p>
+    </div>
+    <div class="dishes-grid">
+      <div class="dish-card">
+        <img src="images/italian-beef.jpg" alt="Italian Beef Sandwich at Bello Manzo" class="dish-card-img" loading="lazy">
+        <div class="dish-card-body">
+          <h3 class="dish-card-name">Italian Beef</h3>
+          <p class="dish-card-desc" data-en="Slow-smoked beef with giardiniera on a hoagie, served with au jus for dipping." data-es="Carne ahumada lenta con giardiniera en pan hoagie, servida con au jus.">Slow-smoked beef with giardiniera on a hoagie, served with au jus for dipping.</p>
+          <span class="dish-card-price" data-en="From $14" data-es="Desde $14">From $14</span>
+        </div>
+      </div>
+      <div class="dish-card">
+        <img src="images/pasta.jpg" alt="Pasta Manzo at Bello Manzo" class="dish-card-img" loading="lazy">
+        <div class="dish-card-body">
+          <h3 class="dish-card-name">Pasta Manzo</h3>
+          <p class="dish-card-desc" data-en="Creamy spaghetti with sun-dried tomatoes, spinach, and our signature sauce." data-es="Espagueti cremoso con tomates secos, espinacas y nuestra salsa exclusiva.">Creamy spaghetti with sun-dried tomatoes, spinach, and our signature sauce.</p>
+          <span class="dish-card-price">$14</span>
+        </div>
+      </div>
+      <div class="dish-card">
+        <img src="images/arancini.jpg" alt="Arancini at Bello Manzo" class="dish-card-img" loading="lazy">
+        <div class="dish-card-body">
+          <h3 class="dish-card-name">Arancini</h3>
+          <p class="dish-card-desc" data-en="Fried risotto balls stuffed with mozzarella and provolone, served with marinara." data-es="Bolas de risotto frito rellenas de mozzarella y provolone, con marinara.">Fried risotto balls stuffed with mozzarella and provolone, served with marinara.</p>
+          <span class="dish-card-price">$12</span>
+        </div>
+      </div>
+      <div class="dish-card">
+        <img src="images/meatballs.jpg" alt="Baked Meatballs at Bello Manzo" class="dish-card-img" loading="lazy">
+        <div class="dish-card-body">
+          <h3 class="dish-card-name">Baked Meatballs</h3>
+          <p class="dish-card-desc" data-en="Homemade meatballs baked in our house marinara with melted parmesan." data-es="Albondigas caseras horneadas en nuestra marinara con parmesano derretido.">Homemade meatballs baked in our house marinara with melted parmesan.</p>
+          <span class="dish-card-price">$14</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FULL MENU -->
+<section class="section section-dark" id="menu">
+  <div class="container">
+    <div style="text-align:center;">
+      <p class="section-label" data-en="Full Menu" data-es="Menu Completo">Full Menu</p>
+      <h2 class="section-title" data-en="Explore Our Menu" data-es="Explora Nuestro Menu">Explore Our Menu</h2>
+      <p class="section-desc center" data-en="From breakfast to dessert, every dish is made with care." data-es="Desde el desayuno hasta el postre, cada plato esta hecho con cuidado.">From breakfast to dessert, every dish is made with care.</p>
+    </div>
+    <div class="menu-tabs">
+      <button class="menu-tab active" data-tab="shareables" data-en="Shareables" data-es="Compartir">Shareables</button>
+      <button class="menu-tab" data-tab="traditionals" data-en="Traditionals" data-es="Tradicionales">Traditionals</button>
+      <button class="menu-tab" data-tab="pasta" data-en="Pasta" data-es="Pasta">Pasta</button>
+      <button class="menu-tab" data-tab="flatbreads" data-en="Flatbreads" data-es="Pizzas">Flatbreads</button>
+      <button class="menu-tab" data-tab="chicken" data-en="Chicken &amp; Fish" data-es="Pollo y Pescado">Chicken &amp; Fish</button>
+      <button class="menu-tab" data-tab="entrees" data-en="Entrees" data-es="Platos Fuertes">Entrees</button>
+      <button class="menu-tab" data-tab="breakfast" data-en="Breakfast" data-es="Desayuno">Breakfast</button>
+      <button class="menu-tab" data-tab="desserts" data-en="Desserts" data-es="Postres">Desserts</button>
+      <button class="menu-tab" data-tab="drinks" data-en="Drinks" data-es="Bebidas">Drinks</button>
+    </div>
+
+    <div class="menu-panel active" id="panel-shareables">
+      <div class="menu-grid">
+        <div class="menu-item"><div><div class="menu-item-name">Arancini</div></div><div class="menu-item-price">$12</div></div>
+        <div class="menu-item"><div><div class="menu-item-name">Baked Meatballs</div></div><div class="menu-item-price">$14</div></div>
+        <div class="menu-item"><div><div class="menu-item-name">Baptized Bread</div></div><div class="menu-item-price">$6</div></div>
+        <div class="menu-item"><div><div class="menu-item-name">Cheese Fries</div></div><div class="menu-item-price">$8</div></div>
+        <div class="menu-item"><div><div class="menu-item-name">Fries</div></div><div class="menu-item-price">$6</div></div>
+        <div class="menu-item"><div><div class="menu-item-name">Garlic Fries</div></div><div class="menu-item-price">$8</div></div>
+        <div class="menu-item"><div><div class="menu-item-name">Onion Rings</div></div><div class="menu-item-price">$8</div></div>
+        <div class="menu-item"><div><div class="menu-item-name">Parmesan Brussels</div></div><div class="menu-item-price">$12</div></div>
+        <div class="menu-item"><div><div class="menu-item-name">Formaggio Di Capra</div></div><div class="menu-item-price">$14</div></div>
+        <div class="menu-item"><div><div class="menu-item-name">Calamari</div></div><div class="menu-item-price">$13</div></div>
+        <div class="menu-item"><div><div class="menu-item-name">Garlic Bread</div></div><div class="menu-item-price">$5</div></div>
+        <div class="menu-item"><div><div class="menu-item-name">Charcuterie Board</div></div><div class="menu-item-price">$20</div></div>
+      </div>
+    </div>
+
+    <div class="menu-panel" id="panel-traditionals">
+      <div class="menu-grid">
+        <div class="menu-item"><div><div class="menu-item-name">Italian Beef (Regular)</div></div><div class="menu-item-price">$14</div></div>
+        <div class="menu-item"><div><div class="menu-item-name">Italian Beef (Double)</div></div><div class="menu-item-price">$16</div></div>
+        <div class="menu-item"><div><div class="menu-item-name">Italian Combo</div></div><div class="menu-item-price">$16</div></div>
+        <div class="menu-item"><div><div class="menu-item-name">Italian Sausage</div></div><div class="menu-item-price">$14</div></div>
+        <div class="menu-item"><div><div class="menu-item-name">Meatball Sandwich</div></div><div class="menu-item-price">$14</div></div>
+      </div>
+    </div>
+
+    <div class="menu-panel" id="panel-pasta">
+      <div class="menu-grid">
+        <div class="menu-item"><div><div class="menu-item-name">Pasta Manzo</div></div><div class="menu-item-price">$14</div></div>
+        <div class="menu-item"><div><div class="menu-item-name">Parmesan Chicken</div></div><div class="menu-item-price">$17</div></div>
+        <div class="menu-item"><div><div class="menu-item-name">Spaghetti &amp; Meatballs</div></div><div class="menu-item-price">$16</div></div>
+        <div class="menu-item"><div><div class="menu-item-name">Ravioli</div></div><div class="menu-item-price">$16</div></div>
+        <div class="menu-item"><div><div class="menu-item-name">Cacio e Pepe</div></div><div class="menu-item-price">$12</div></div>
+        <div class="menu-item"><div><div class="menu-item-name">Primavera</div></div><div class="menu-item-price">$15</div></div>
+      </div>
+    </div>
+
+    <div class="menu-panel" id="panel-flatbreads">
+      <div class="menu-grid">
+        <div class="menu-item"><div><div class="menu-item-name">Carne</div></div><div class="menu-item-price">$16</div></div>
+        <div class="menu-item"><div><div class="menu-item-name">Cheese</div></div><div class="menu-item-price">$10</div></div>
+        <div class="menu-item"><div><div class="menu-item-name">Brussels Sprout</div></div><div class="menu-item-price">$16</div></div>
+        <div class="menu-item"><div><div class="menu-item-name">Margherita</div></div><div class="menu-item-price">$14</div></div>
+        <div class="menu-item"><div><div class="menu-item-name">Spinach &amp; Feta</div></div><div class="menu-item-price">$14</div></div>
+        <div class="menu-item"><div><div class="menu-item-name">Verduras</div></div><div class="menu-item-price">$14</div></div>
+      </div>
+    </div>
+
+    <div class="menu-panel" id="panel-chicken">
+      <div class="menu-grid">
+        <div class="menu-item"><div><div class="menu-item-name">Chicken Sandwich</div></div><div class="menu-item-price">$12</div></div>
+        <div class="menu-item"><div><div class="menu-item-name">Fish Sandwich</div></div><div class="menu-item-price">$13</div></div>
+        <div class="menu-item"><div><div class="menu-item-name">Parmesan Chicken</div></div><div class="menu-item-price">$13</div></div>
+        <div class="menu-item"><div><div class="menu-item-name">Spicy Chicken</div></div><div class="menu-item-price">$13</div></div>
+      </div>
+    </div>
+
+    <div class="menu-panel" id="panel-entrees">
+      <div class="menu-grid">
+        <div class="menu-item"><div><div class="menu-item-name">Bello Creamy Chicken</div></div><div class="menu-item-price">$20</div></div>
+        <div class="menu-item"><div><div class="menu-item-name">Lemon Capers Mahi Mahi</div></div><div class="menu-item-price">$24</div></div>
+        <div class="menu-item"><div><div class="menu-item-name">Bistecca</div></div><div class="menu-item-price">$30</div></div>
+      </div>
+    </div>
+
+    <div class="menu-panel" id="panel-breakfast">
+      <div class="menu-grid">
+        <div class="menu-item"><div><div class="menu-item-name">Breakfast Toastie</div></div><div class="menu-item-price">$9</div></div>
+        <div class="menu-item"><div><div class="menu-item-name">Fritatta</div></div><div class="menu-item-price">$12</div></div>
+        <div class="menu-item"><div><div class="menu-item-name">Huevos Rotos</div></div><div class="menu-item-price">$14</div></div>
+        <div class="menu-item"><div><div class="menu-item-name">Italian Beef Omelette</div></div><div class="menu-item-price">$14</div></div>
+      </div>
+    </div>
+
+    <div class="menu-panel" id="panel-desserts">
+      <div class="menu-grid">
+        <div class="menu-item"><div><div class="menu-item-name">Cannoli</div></div><div class="menu-item-price">$9</div></div>
+        <div class="menu-item"><div><div class="menu-item-name">Chocolate Cake</div></div><div class="menu-item-price">$10</div></div>
+        <div class="menu-item"><div><div class="menu-item-name">Tiramisu Cake</div></div><div class="menu-item-price">$10</div></div>
+      </div>
+    </div>
+
+    <div class="menu-panel" id="panel-drinks">
+      <div class="menu-grid">
+        <div class="menu-item"><div><div class="menu-item-name">Coffee</div></div><div class="menu-item-price">$3</div></div>
+        <div class="menu-item"><div><div class="menu-item-name">Espresso</div></div><div class="menu-item-price">$4</div></div>
+        <div class="menu-item"><div><div class="menu-item-name">Cappuccino</div></div><div class="menu-item-price">$5</div></div>
+        <div class="menu-item"><div><div class="menu-item-name">Latte</div></div><div class="menu-item-price">$5</div></div>
+        <div class="menu-item"><div><div class="menu-item-name">Italian Soda</div></div><div class="menu-item-price">$4</div></div>
+        <div class="menu-item"><div><div class="menu-item-name">Limonata</div></div><div class="menu-item-price">$4</div></div>
+        <div class="menu-item"><div><div class="menu-item-name">Juice</div></div><div class="menu-item-price">$4</div></div>
+        <div class="menu-item"><div><div class="menu-item-name">Pitcher</div></div><div class="menu-item-price">$10</div></div>
+      </div>
+    </div>
+
+    <div style="text-align:center;margin-top:40px;">
+      <a href="https://online.skytab.com/c578852c91c889b67dc393fb2d81378a" target="_blank" class="btn-primary" style="background:var(--color-primary);" data-en="Order Online" data-es="Ordenar en Linea">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+        Order Online
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="section" id="about">
+  <div class="container">
+    <div class="about-grid">
+      <img src="images/restaurant.jpg" alt="Inside Bello Manzo restaurant, Fredericksburg VA" class="about-img" loading="lazy">
+      <div class="about-text">
+        <p class="section-label" data-en="Our Story" data-es="Nuestra Historia">Our Story</p>
+        <h2 class="section-title" data-en="Ruth &amp; Jose Matus" data-es="Ruth y Jose Matus">Ruth &amp; Jose Matus</h2>
+        <p data-en="With over 25 years of combined restaurant experience and an Executive Chef trained in Chicago, Ruth and Jose Matus opened Bello Manzo in July 2023 on historic Caroline Street in downtown Fredericksburg." data-es="Con mas de 25 anos de experiencia combinada en restaurantes y un Chef Ejecutivo formado en Chicago, Ruth y Jose Matus abrieron Bello Manzo en julio de 2023 en la historica calle Caroline en el centro de Fredericksburg.">With over 25 years of combined restaurant experience and an Executive Chef trained in Chicago, Ruth and Jose Matus opened Bello Manzo in July 2023 on historic Caroline Street in downtown Fredericksburg.</p>
+        <p data-en="Bello Manzo stands as a tribute to the excellence of American beef, known as 'Good Beef.' They envisioned a place where families come together around the dining table to savor exquisite food and create enduring memories." data-es="Bello Manzo es un tributo a la excelencia de la carne americana, conocida como 'Buena Carne.' Imaginaron un lugar donde las familias se reunen alrededor de la mesa para saborear comida exquisita y crear recuerdos duraderos.">Bello Manzo stands as a tribute to the excellence of American beef, known as "Good Beef." They envisioned a place where families come together around the dining table to savor exquisite food and create enduring memories.</p>
+        <blockquote class="about-quote" data-en="&ldquo;La mia casa e la tua casa&rdquo; &mdash; Come in as a guest, leave as family." data-es="&ldquo;La mia casa e la tua casa&rdquo; &mdash; Entra como invitado, vete como familia.">&ldquo;La mia casa e la tua casa&rdquo; &mdash; Come in as a guest, leave as family.</blockquote>
+        <p data-en="Today, Bello Manzo features two outdoor patios, a full bar, and a live music stage, making it one of downtown Fredericksburg's most vibrant dining destinations." data-es="Hoy, Bello Manzo cuenta con dos terrazas al aire libre, un bar completo y un escenario de musica en vivo, convirtiendolo en uno de los destinos gastronomicos mas vibrantes del centro de Fredericksburg.">Today, Bello Manzo features two outdoor patios, a full bar, and a live music stage, making it one of downtown Fredericksburg's most vibrant dining destinations.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section class="section section-dark" id="process">
+  <div class="container">
+    <div style="text-align:center;">
+      <p class="section-label" data-en="How It Works" data-es="Como Funciona">How It Works</p>
+      <h2 class="section-title" data-en="Your Dining Experience" data-es="Tu Experiencia Gastronomica">Your Dining Experience</h2>
+      <p class="section-desc center" data-en="From reservation to dessert, we make every visit special." data-es="Desde la reservacion hasta el postre, hacemos cada visita especial.">From reservation to dessert, we make every visit special.</p>
+    </div>
+    <div class="timeline" id="timeline">
+      <div class="timeline-line" id="timelineLine"></div>
+      <div class="timeline-step">
+        <div class="timeline-dot"></div>
+        <p class="timeline-num" data-en="Step 01" data-es="Paso 01">Step 01</p>
+        <h3 class="timeline-title" data-en="Reserve Your Table" data-es="Reserva Tu Mesa">Reserve Your Table</h3>
+        <p class="timeline-desc" data-en="Book online or call us. Walk-ins are always welcome, but reservations guarantee your spot during peak hours." data-es="Reserva en linea o llamanos. Siempre aceptamos visitas sin cita, pero las reservaciones garantizan tu lugar en horas pico.">Book online or call us. Walk-ins are always welcome, but reservations guarantee your spot during peak hours.</p>
+      </div>
+      <div class="timeline-step">
+        <div class="timeline-dot"></div>
+        <p class="timeline-num" data-en="Step 02" data-es="Paso 02">Step 02</p>
+        <h3 class="timeline-title" data-en="Choose Your Setting" data-es="Elige Tu Ambiente">Choose Your Setting</h3>
+        <p class="timeline-desc" data-en="Dine inside our warm Italian-inspired interior, enjoy one of two outdoor patios, or grab a seat at the bar." data-es="Cena en nuestro calido interior de inspiracion italiana, disfruta de una de nuestras dos terrazas, o sientate en el bar.">Dine inside our warm Italian-inspired interior, enjoy one of two outdoor patios, or grab a seat at the bar.</p>
+      </div>
+      <div class="timeline-step">
+        <div class="timeline-dot"></div>
+        <p class="timeline-num" data-en="Step 03" data-es="Paso 03">Step 03</p>
+        <h3 class="timeline-title" data-en="Savor Every Bite" data-es="Saborea Cada Bocado">Savor Every Bite</h3>
+        <p class="timeline-desc" data-en="From our signature Italian beef to handmade pasta, every dish is prepared fresh by our experienced kitchen team." data-es="Desde nuestra exclusiva carne italiana hasta la pasta hecha a mano, cada plato es preparado fresco por nuestro experimentado equipo de cocina.">From our signature Italian beef to handmade pasta, every dish is prepared fresh by our experienced kitchen team.</p>
+      </div>
+      <div class="timeline-step">
+        <div class="timeline-dot"></div>
+        <p class="timeline-num" data-en="Step 04" data-es="Paso 04">Step 04</p>
+        <h3 class="timeline-title" data-en="Leave as Family" data-es="Vete Como Familia">Leave as Family</h3>
+        <p class="timeline-desc" data-en="Finish with a cannoli or tiramisu, enjoy live music on the patio, and come back again. Once you visit, you're part of the Bello Manzo family." data-es="Termina con un cannoli o tiramisu, disfruta la musica en vivo en la terraza, y regresa pronto. Una vez que nos visitas, eres parte de la familia Bello Manzo.">Finish with a cannoli or tiramisu, enjoy live music on the patio, and come back again. Once you visit, you're part of the Bello Manzo family.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="section" id="reviews">
+  <div class="container">
+    <div style="text-align:center;">
+      <p class="section-label" data-en="What People Say" data-es="Lo Que Dicen">What People Say</p>
+      <h2 class="section-title" data-en="Real Reviews" data-es="Resenas Reales">Real Reviews</h2>
+      <p class="section-desc center" data-en="Read what our guests are saying about their experience." data-es="Lee lo que nuestros clientes dicen sobre su experiencia.">Read what our guests are saying about their experience.</p>
+    </div>
+    <div class="reviews-grid">
+      <div class="review-card">
+        <div class="review-stars" aria-label="5 out of 5 stars">
+          <svg class="review-star" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg class="review-star" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg class="review-star" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg class="review-star" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg class="review-star" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        </div>
+        <p class="review-text">"I recently had lunch at Bello Manzo with 12 friends. The service was courteous &amp; friendly, even accommodating those with mobility issues. We ordered a variety of dishes &amp; were all pleased with the exceptional flavors &amp; presentation of each selection. It was an A+ dining experience; highly recommended."</p>
+        <div class="review-author">
+          <div class="review-avatar">G</div>
+          <div>
+            <div class="review-name">Google Reviewer</div>
+            <div class="review-date">July 2025</div>
+          </div>
+        </div>
+      </div>
+      <div class="review-card">
+        <div class="review-stars" aria-label="5 out of 5 stars">
+          <svg class="review-star" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg class="review-star" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg class="review-star" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg class="review-star" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg class="review-star" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        </div>
+        <p class="review-text">"The food is incredible at Bello Manzo!!! The best in Fredericksburg!! The staff is the friendliest!!"</p>
+        <div class="review-author">
+          <div class="review-avatar">G</div>
+          <div>
+            <div class="review-name">Google Reviewer</div>
+            <div class="review-date">November 2024</div>
+          </div>
+        </div>
+      </div>
+      <div class="review-card">
+        <div class="review-stars" aria-label="5 out of 5 stars">
+          <svg class="review-star" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg class="review-star" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg class="review-star" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg class="review-star" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg class="review-star" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        </div>
+        <p class="review-text">"We had lunch on a Saturday afternoon and loved it. Their Italian beef sandwich was absolutely delicious. The other food was equally amazing. Great interior as well, with a nice bar and patio in back. We loved it!"</p>
+        <div class="review-author">
+          <div class="review-avatar">G</div>
+          <div>
+            <div class="review-name">Google Reviewer</div>
+            <div class="review-date">October 2024</div>
+          </div>
+        </div>
+      </div>
+      <div class="review-card">
+        <div class="review-stars" aria-label="5 out of 5 stars">
+          <svg class="review-star" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg class="review-star" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg class="review-star" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg class="review-star" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg class="review-star" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        </div>
+        <p class="review-text">"Bello Manzo was my final destination &amp; end to a beautiful day in downtown Fredericksburg, Virginia."</p>
+        <div class="review-author">
+          <div class="review-avatar">O</div>
+          <div>
+            <div class="review-name">Ophelia B.</div>
+            <div class="review-date">August 2025</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="reviews-cta">
+      <p data-en="Enjoyed your visit? Leave us a review and get 10% off your next order." data-es="Disfrutaste tu visita? Dejanos una resena y recibe 10% de descuento en tu proxima orden.">Enjoyed your visit? Leave us a review and get 10% off your next order.</p>
+      <a href="https://www.google.com/maps/place/Bello+Manzo/@38.3013727,-77.4592271" target="_blank" data-en="Leave a Google Review" data-es="Dejar Resena en Google">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        Leave a Google Review
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- HOURS & LOCATION -->
+<section class="section section-dark" id="hours">
+  <div class="container">
+    <div style="text-align:center;">
+      <p class="section-label" data-en="Visit Us" data-es="Visitanos">Visit Us</p>
+      <h2 class="section-title" data-en="Hours &amp; Location" data-es="Horario y Ubicacion">Hours &amp; Location</h2>
+    </div>
+    <div class="hours-grid">
+      <div>
+        <ul class="hours-list" id="hoursList">
+          <li data-day="1"><span class="day" data-en="Monday" data-es="Lunes">Monday</span><span class="time">11:00 AM - 7:00 PM</span></li>
+          <li data-day="2" class="closed"><span class="day" data-en="Tuesday" data-es="Martes">Tuesday</span><span class="time" data-en="CLOSED" data-es="CERRADO">CLOSED</span></li>
+          <li data-day="3"><span class="day" data-en="Wednesday" data-es="Miercoles">Wednesday</span><span class="time">11:00 AM - 8:00 PM</span></li>
+          <li data-day="4"><span class="day" data-en="Thursday" data-es="Jueves">Thursday</span><span class="time">11:00 AM - 8:00 PM</span></li>
+          <li data-day="5"><span class="day" data-en="Friday" data-es="Viernes">Friday</span><span class="time">11:00 AM - 9:00 PM</span></li>
+          <li data-day="6"><span class="day" data-en="Saturday" data-es="Sabado">Saturday</span><span class="time">11:00 AM - 9:00 PM</span></li>
+          <li data-day="0"><span class="day" data-en="Sunday" data-es="Domingo">Sunday</span><span class="time">11:00 AM - 5:00 PM</span></li>
+        </ul>
+        <p style="margin-top:16px;font-size:var(--text-sm);color:var(--color-primary);font-weight:600;" data-en="Happy Hour: Monday-Friday, 3-6 PM" data-es="Hora Feliz: Lunes a Viernes, 3-6 PM">Happy Hour: Monday-Friday, 3-6 PM</p>
+      </div>
+      <div>
+        <div class="map-container">
+          <iframe src="https://www.openstreetmap.org/export/embed.html?bbox=-77.4622%2C38.2994%2C-77.4562%2C38.3034&layer=mapnik&marker=38.3014%2C-77.4592" loading="lazy" title="Map showing Bello Manzo location"></iframe>
+        </div>
+        <div class="location-info">
+          <p><strong>715 Caroline Street</strong><br>Fredericksburg, VA 22401</p>
+          <p><a href="tel:+15406811566">(540) 681-1566</a></p>
+          <p><a href="https://maps.google.com/?q=715+Caroline+St+Fredericksburg+VA+22401" target="_blank" data-en="Get Directions" data-es="Como Llegar">Get Directions</a></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="section" id="faq">
+  <div class="container">
+    <div style="text-align:center;">
+      <p class="section-label" data-en="Questions" data-es="Preguntas">Questions</p>
+      <h2 class="section-title" data-en="Frequently Asked" data-es="Preguntas Frecuentes">Frequently Asked</h2>
+    </div>
+    <div class="faq-list">
+      <details class="faq-item">
+        <summary data-en="What kind of food does Bello Manzo serve?" data-es="Que tipo de comida sirve Bello Manzo?">What kind of food does Bello Manzo serve?</summary>
+        <p class="faq-answer" data-en="We specialize in Italian-American cuisine with a focus on premium beef. Our menu features Chicago-style Italian beef sandwiches, handmade pasta, wood-fired flatbreads, shareables, entrees, and a full dessert menu. We also have a full bar with cocktails, wine, and espresso." data-es="Nos especializamos en cocina italoamericana con enfoque en carne premium. Nuestro menu incluye sandwiches de carne italiana estilo Chicago, pasta artesanal, flatbreads, aperitivos, platos fuertes y postres. Tambien tenemos un bar completo con cocteles, vino y espresso.">We specialize in Italian-American cuisine with a focus on premium beef. Our menu features Chicago-style Italian beef sandwiches, handmade pasta, wood-fired flatbreads, shareables, entrees, and a full dessert menu. We also have a full bar with cocktails, wine, and espresso.</p>
+      </details>
+      <details class="faq-item">
+        <summary data-en="Does Bello Manzo take reservations?" data-es="Bello Manzo acepta reservaciones?">Does Bello Manzo take reservations?</summary>
+        <p class="faq-answer" data-en="Yes! We accept reservations through our online booking system. Walk-ins are always welcome, but we recommend reservations for weekend evenings and parties of 4 or more." data-es="Si! Aceptamos reservaciones a traves de nuestro sistema de reservas en linea. Las visitas sin cita siempre son bienvenidas, pero recomendamos reservar para las noches de fin de semana y grupos de 4 o mas.">Yes! We accept reservations through our online booking system. Walk-ins are always welcome, but we recommend reservations for weekend evenings and parties of 4 or more.</p>
+      </details>
+      <details class="faq-item">
+        <summary data-en="Do you have outdoor seating?" data-es="Tienen mesas al aire libre?">Do you have outdoor seating?</summary>
+        <p class="faq-answer" data-en="Yes, we have two outdoor patios. One features a stage for live music events. Outdoor seating is available weather permitting." data-es="Si, tenemos dos terrazas al aire libre. Una cuenta con un escenario para eventos de musica en vivo. Las mesas al aire libre estan disponibles segun el clima.">Yes, we have two outdoor patios. One features a stage for live music events. Outdoor seating is available weather permitting.</p>
+      </details>
+      <details class="faq-item">
+        <summary data-en="Is there a Happy Hour?" data-es="Tienen Hora Feliz?">Is there a Happy Hour?</summary>
+        <p class="faq-answer" data-en="Yes! Happy Hour runs Monday through Friday from 3pm to 6pm with specials on drinks and select menu items." data-es="Si! La Hora Feliz es de lunes a viernes de 3pm a 6pm con especiales en bebidas y platillos selectos.">Yes! Happy Hour runs Monday through Friday from 3pm to 6pm with specials on drinks and select menu items.</p>
+      </details>
+      <details class="faq-item">
+        <summary data-en="Can you accommodate large parties?" data-es="Pueden acomodar grupos grandes?">Can you accommodate large parties?</summary>
+        <p class="faq-answer" data-en="Absolutely. We regularly host large groups and events. Please call ahead or reserve online for parties of 6 or more so we can ensure the best experience for your group." data-es="Por supuesto. Regularmente atendemos grupos grandes y eventos. Llame con anticipacion o reserve en linea para grupos de 6 o mas para asegurar la mejor experiencia.">Absolutely. We regularly host large groups and events. Please call ahead or reserve online for parties of 6 or more so we can ensure the best experience for your group.</p>
+      </details>
+      <details class="faq-item">
+        <summary data-en="Do you offer online ordering?" data-es="Ofrecen pedidos en linea?">Do you offer online ordering?</summary>
+        <p class="faq-answer" data-en="Yes, you can order online for pickup through our SkyTab ordering system. We recommend dining in for the full Bello Manzo experience." data-es="Si, puede ordenar en linea para recoger a traves de nuestro sistema SkyTab. Recomendamos cenar en el restaurante para la experiencia completa de Bello Manzo.">Yes, you can order online for pickup through our SkyTab ordering system. We recommend dining in for the full Bello Manzo experience.</p>
+      </details>
+      <details class="faq-item">
+        <summary data-en="What is the most popular dish?" data-es="Cual es el plato mas popular?">What is the most popular dish?</summary>
+        <p class="faq-answer" data-en="Our Italian Beef sandwich is our signature dish and the most popular item on the menu. Made with slow-smoked beef, giardiniera, and served with au jus on a hoagie roll, it's what put us on the map." data-es="Nuestro sandwich de Carne Italiana es nuestro plato estrella y el mas popular del menu. Hecho con carne ahumada lenta, giardiniera y servido con au jus en un pan hoagie, es lo que nos puso en el mapa.">Our Italian Beef sandwich is our signature dish and the most popular item on the menu. Made with slow-smoked beef, giardiniera, and served with au jus on a hoagie roll, it's what put us on the map.</p>
+      </details>
+      <details class="faq-item">
+        <summary data-en="Where is Bello Manzo located?" data-es="Donde esta ubicado Bello Manzo?">Where is Bello Manzo located?</summary>
+        <p class="faq-answer" data-en="We are at 715 Caroline Street in historic downtown Fredericksburg, Virginia 22401. We are walking distance from many shops and attractions on Caroline Street." data-es="Estamos en 715 Caroline Street en el centro historico de Fredericksburg, Virginia 22401. Estamos a poca distancia de muchas tiendas y atracciones de la calle Caroline.">We are at 715 Caroline Street in historic downtown Fredericksburg, Virginia 22401. We are walking distance from many shops and attractions on Caroline Street.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- CTA BANNER -->
+<div class="cta-banner">
+  <h2 data-en="Ready to Experience Bello Manzo?" data-es="Listo para Probar Bello Manzo?">Ready to Experience Bello Manzo?</h2>
+  <p data-en="Reserve your table or order online for pickup." data-es="Reserva tu mesa u ordena en linea para recoger.">Reserve your table or order online for pickup.</p>
+  <div class="cta-buttons">
+    <a href="https://reservations.shift4payments.com/#/d6046e52-9bbc-4888-93e2-9be7bfc10700" target="_blank" class="btn-primary" data-en="Reserve a Table" data-es="Reservar Mesa">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+      Reserve a Table
+    </a>
+    <a href="tel:+15406811566" class="btn-outline">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+      (540) 681-1566
+    </a>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-grid">
+    <div>
+      <div class="footer-brand">Bello Manzo</div>
+      <p class="footer-tagline">"La mia casa e la tua casa"</p>
+      <p data-en="Italian-American restaurant in historic downtown Fredericksburg, VA. Family-owned and operated by Ruth &amp; Jose Matus." data-es="Restaurante italoamericano en el centro historico de Fredericksburg, VA. De propiedad familiar, operado por Ruth y Jose Matus.">Italian-American restaurant in historic downtown Fredericksburg, VA. Family-owned and operated by Ruth &amp; Jose Matus.</p>
+    </div>
+    <div>
+      <h4 data-en="Quick Links" data-es="Enlaces">Quick Links</h4>
+      <ul class="footer-links">
+        <li><a href="#dishes" data-en="Menu" data-es="Menu">Menu</a></li>
+        <li><a href="#about" data-en="About" data-es="Nosotros">About</a></li>
+        <li><a href="#reviews" data-en="Reviews" data-es="Resenas">Reviews</a></li>
+        <li><a href="#hours" data-en="Hours" data-es="Horario">Hours</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4 data-en="Order &amp; Reserve" data-es="Ordenar y Reservar">Order &amp; Reserve</h4>
+      <ul class="footer-links">
+        <li><a href="https://reservations.shift4payments.com/#/d6046e52-9bbc-4888-93e2-9be7bfc10700" target="_blank" data-en="Reserve a Table" data-es="Reservar Mesa">Reserve a Table</a></li>
+        <li><a href="https://online.skytab.com/c578852c91c889b67dc393fb2d81378a" target="_blank" data-en="Order Online" data-es="Ordenar en Linea">Order Online</a></li>
+        <li><a href="https://www.facebook.com/BelloManz0" target="_blank">Facebook</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4 data-en="Contact" data-es="Contacto">Contact</h4>
+      <ul class="footer-links">
+        <li>715 Caroline St</li>
+        <li>Fredericksburg, VA 22401</li>
+        <li><a href="tel:+15406811566">(540) 681-1566</a></li>
+        <li><a href="https://maps.google.com/?q=715+Caroline+St+Fredericksburg+VA+22401" target="_blank" data-en="Get Directions" data-es="Como Llegar">Get Directions</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; 2025 Bello Manzo. All rights reserved. | <span data-en="Website by" data-es="Sitio web por">Website by</span> <a href="https://kalnyesgrowth.com" target="_blank" style="color:var(--color-accent);">KalnyesGrowth</a></p>
+  </div>
+</footer>
+
+<!-- MOBILE STICKY -->
+<div class="mobile-sticky">
+  <a href="tel:+15406811566" class="sticky-call">
+    <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+    Call
+  </a>
+  <a href="https://reservations.shift4payments.com/#/d6046e52-9bbc-4888-93e2-9be7bfc10700" target="_blank" class="sticky-reserve" data-en="Reserve" data-es="Reservar">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+    Reserve
+  </a>
+</div>
+
+<!-- LANGUAGE TOGGLE -->
+<button class="lang-toggle" id="langToggle" aria-label="Toggle language">
+  <span class="flag">EN</span> | <span class="flag">ES</span>
+</button>
+
+<!-- POPUPS -->
+<div class="popup-overlay" id="popupExit" role="dialog" aria-label="Special offer popup">
+  <div class="popup">
+    <button class="popup-close" aria-label="Close popup" onclick="closePopup('popupExit')">&times;</button>
+    <h3 data-en="Before You Go..." data-es="Antes de Irte...">Before You Go...</h3>
+    <p data-en="Reserve a table and mention this popup for a complimentary dessert with your meal." data-es="Reserva una mesa y menciona este popup para un postre de cortesia con tu comida.">Reserve a table and mention this popup for a complimentary dessert with your meal.</p>
+    <a href="https://reservations.shift4payments.com/#/d6046e52-9bbc-4888-93e2-9be7bfc10700" target="_blank" class="btn-primary" data-en="Reserve Now" data-es="Reservar Ahora">Reserve Now</a>
+  </div>
+</div>
+
+<div class="popup-overlay" id="popupScroll" role="dialog" aria-label="Social proof popup">
+  <div class="popup">
+    <button class="popup-close" aria-label="Close popup" onclick="closePopup('popupScroll')">&times;</button>
+    <h3 data-en="People Love Bello Manzo" data-es="La Gente Ama Bello Manzo">People Love Bello Manzo</h3>
+    <p data-en="149+ Google reviews with a 4.7 star rating. Join the families who have made us their go-to spot in downtown Fredericksburg." data-es="149+ resenas en Google con calificacion de 4.7 estrellas. Unete a las familias que nos han convertido en su lugar favorito del centro de Fredericksburg.">149+ Google reviews with a 4.7 star rating. Join the families who have made us their go-to spot in downtown Fredericksburg.</p>
+    <a href="#menu" class="btn-primary" onclick="closePopup('popupScroll')" data-en="View Our Menu" data-es="Ver Nuestro Menu">View Our Menu</a>
+  </div>
+</div>
+
+<div class="popup-overlay" id="popupTimer" role="dialog" aria-label="Reservation reminder popup">
+  <div class="popup">
+    <button class="popup-close" aria-label="Close popup" onclick="closePopup('popupTimer')">&times;</button>
+    <h3 data-en="Happy Hour 3-6 PM" data-es="Hora Feliz 3-6 PM">Happy Hour 3-6 PM</h3>
+    <p data-en="Join us Monday through Friday for drink specials and good vibes. Reserve your spot at the bar or on the patio." data-es="Acompananos de lunes a viernes para especiales en bebidas y buen ambiente. Reserva tu lugar en el bar o en la terraza.">Join us Monday through Friday for drink specials and good vibes. Reserve your spot at the bar or on the patio.</p>
+    <a href="tel:+15406811566" class="btn-primary" data-en="Call to Reserve" data-es="Llamar para Reservar">Call to Reserve</a>
+  </div>
+</div>
+
+<script>
+// Canvas Video Renderer
+(function(){
+  const canvas = document.getElementById('heroCanvas');
+  if (!canvas) return;
+  const ctx = canvas.getContext('2d');
+  const video = document.createElement('video');
+  video.muted = true;
+  video.loop = true;
+  video.playsInline = true;
+  video.setAttribute('playsinline','');
+  video.setAttribute('webkit-playsinline','');
+  video.preload = 'auto';
+  video.src = window.innerWidth < 768 ? 'hero-mobile.mp4' : 'hero.mp4';
+
+  function resize() {
+    canvas.width = canvas.offsetWidth * (window.devicePixelRatio > 1 ? 2 : 1);
+    canvas.height = canvas.offsetHeight * (window.devicePixelRatio > 1 ? 2 : 1);
+  }
+  function draw() {
+    if (!video.paused && !video.ended) {
+      ctx.drawImage(video, 0, 0, canvas.width, canvas.height);
+    }
+    requestAnimationFrame(draw);
+  }
+  video.addEventListener('canplay', function() {
+    resize();
+    video.play().catch(function(){});
+    draw();
+  });
+  window.addEventListener('resize', resize);
+  video.load();
+})();
+
+// Nav scroll
+(function(){
+  const nav = document.querySelector('nav');
+  const hero = document.querySelector('.hero');
+  window.addEventListener('scroll', function(){
+    if (window.scrollY > hero.offsetHeight - 80) {
+      nav.classList.add('scrolled');
+    } else {
+      nav.classList.remove('scrolled');
+    }
+  });
+})();
+
+// Mobile menu
+function toggleMenu(){
+  const links = document.getElementById('navLinks');
+  const btn = document.querySelector('.hamburger');
+  links.classList.toggle('open');
+  btn.setAttribute('aria-expanded', links.classList.contains('open'));
+}
+
+// Menu tabs
+(function(){
+  const tabs = document.querySelectorAll('.menu-tab');
+  tabs.forEach(function(tab){
+    tab.addEventListener('click', function(){
+      tabs.forEach(function(t){ t.classList.remove('active'); });
+      tab.classList.add('active');
+      document.querySelectorAll('.menu-panel').forEach(function(p){ p.classList.remove('active'); });
+      document.getElementById('panel-' + tab.dataset.tab).classList.add('active');
+    });
+  });
+})();
+
+// Timeline scroll animation
+(function(){
+  const timeline = document.getElementById('timeline');
+  const line = document.getElementById('timelineLine');
+  const steps = timeline.querySelectorAll('.timeline-step');
+  window.addEventListener('scroll', function(){
+    const rect = timeline.getBoundingClientRect();
+    const timeH = timeline.offsetHeight;
+    const winH = window.innerHeight;
+    const scrolled = Math.max(0, Math.min(1, (winH - rect.top) / (winH + timeH)));
+    line.style.height = (scrolled * timeH) + 'px';
+    steps.forEach(function(step){
+      const sr = step.getBoundingClientRect();
+      if (sr.top < winH * 0.75) {
+        step.classList.add('active');
+      }
+    });
+  });
+})();
+
+// Highlight today's hours
+(function(){
+  const today = new Date().getDay();
+  const items = document.querySelectorAll('#hoursList li');
+  items.forEach(function(li){
+    if (parseInt(li.dataset.day) === today) {
+      li.classList.add('today');
+    }
+  });
+})();
+
+// Popups
+var popupShown = {};
+function closePopup(id) {
+  document.getElementById(id).classList.remove('active');
+  popupShown[id] = true;
+}
+
+// Exit intent
+document.addEventListener('mouseleave', function(e){
+  if (e.clientY < 0 && !popupShown.popupExit) {
+    document.getElementById('popupExit').classList.add('active');
+    popupShown.popupExit = true;
+  }
+});
+
+// Scroll depth (60%)
+window.addEventListener('scroll', function(){
+  if (popupShown.popupScroll) return;
+  var scrollPct = window.scrollY / (document.body.scrollHeight - window.innerHeight);
+  if (scrollPct > 0.6) {
+    document.getElementById('popupScroll').classList.add('active');
+    popupShown.popupScroll = true;
+  }
+});
+
+// Timed popup (30s)
+setTimeout(function(){
+  if (!popupShown.popupTimer) {
+    document.getElementById('popupTimer').classList.add('active');
+    popupShown.popupTimer = true;
+  }
+}, 30000);
+
+// Close on overlay click
+document.querySelectorAll('.popup-overlay').forEach(function(overlay){
+  overlay.addEventListener('click', function(e){
+    if (e.target === overlay) {
+      overlay.classList.remove('active');
+      popupShown[overlay.id] = true;
+    }
+  });
+});
+
+// Language Toggle (EN/ES)
+(function(){
+  var lang = 'en';
+  var btn = document.getElementById('langToggle');
+  btn.addEventListener('click', function(){
+    lang = lang === 'en' ? 'es' : 'en';
+    btn.innerHTML = lang === 'en'
+      ? '<span class="flag">EN</span> | <span class="flag">ES</span>'
+      : '<span class="flag">ES</span> | <span class="flag">EN</span>';
+    document.querySelectorAll('[data-' + lang + ']').forEach(function(el){
+      var val = el.getAttribute('data-' + lang);
+      if (val) {
+        if (el.tagName === 'INPUT') { el.placeholder = val; }
+        else { el.textContent = val; }
+      }
+    });
+    document.documentElement.lang = lang;
+  });
+})();
+
+// Smooth scroll
+document.querySelectorAll('a[href^="#"]').forEach(function(a){
+  a.addEventListener('click', function(e){
+    var target = document.querySelector(this.getAttribute('href'));
+    if (target) {
+      e.preventDefault();
+      target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      var links = document.getElementById('navLinks');
+      if (links.classList.contains('open')) { toggleMenu(); }
+    }
+  });
+});
+</script>
+</body>
+</html>
